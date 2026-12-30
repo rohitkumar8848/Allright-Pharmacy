@@ -1,0 +1,345 @@
+{
+ "actions": [],
+ "creation": "2026-12-29 10:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "brand",
+  "store_name",
+  "support_phone",
+  "support_email",
+  "cb1",
+  "drug_licence_numbers",
+  "pharmacist_details",
+  "selling",
+  "company",
+  "warehouse",
+  "price_list",
+  "cb2",
+  "customer_group",
+  "territory",
+  "taxes_template",
+  "delivery",
+  "minimum_order",
+  "delivery_fee",
+  "free_delivery_above",
+  "cb3",
+  "delivery_account",
+  "deliver_to_all_pincodes",
+  "default_delivery_days",
+  "max_packs_per_item",
+  "payments",
+  "payment_gateway",
+  "payment_account",
+  "cb4",
+  "razorpay_key_id",
+  "razorpay_key_secret",
+  "razorpay_webhook_secret",
+  "rewards",
+  "referral_welcome",
+  "referral_reward",
+  "cb5",
+  "wallet_max_percent",
+  "returns",
+  "return_days",
+  "returns_warehouse",
+  "services",
+  "courier_webhook_token",
+  "firebase_service_account",
+  "cb6",
+  "video_server",
+  "app_link"
+ ],
+ "fields": [
+  {
+   "fieldname": "brand",
+   "fieldtype": "Section Break",
+   "label": "Brand"
+  },
+  {
+   "fieldname": "store_name",
+   "fieldtype": "Data",
+   "label": "Store Name",
+   "reqd": 1,
+   "default": "Allright Pharmacy"
+  },
+  {
+   "fieldname": "support_phone",
+   "fieldtype": "Data",
+   "label": "Support Phone"
+  },
+  {
+   "fieldname": "support_email",
+   "fieldtype": "Data",
+   "label": "Support Email"
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break",
+   "label": " "
+  },
+  {
+   "fieldname": "drug_licence_numbers",
+   "fieldtype": "Small Text",
+   "label": "Drug Licence Numbers",
+   "description": "Shown in the app"
+  },
+  {
+   "fieldname": "pharmacist_details",
+   "fieldtype": "Small Text",
+   "label": "Pharmacist Details",
+   "description": "Name and registration number of the pharmacist, shown in the app"
+  },
+  {
+   "fieldname": "selling",
+   "fieldtype": "Section Break",
+   "label": "Selling"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "warehouse",
+   "fieldtype": "Link",
+   "label": "Warehouse",
+   "options": "Warehouse",
+   "reqd": 1
+  },
+  {
+   "fieldname": "price_list",
+   "fieldtype": "Link",
+   "label": "Price List",
+   "options": "Price List",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cb2",
+   "fieldtype": "Column Break",
+   "label": " "
+  },
+  {
+   "fieldname": "customer_group",
+   "fieldtype": "Link",
+   "label": "Customer Group",
+   "options": "Customer Group",
+   "reqd": 1
+  },
+  {
+   "fieldname": "territory",
+   "fieldtype": "Link",
+   "label": "Territory",
+   "options": "Territory",
+   "reqd": 1
+  },
+  {
+   "fieldname": "taxes_template",
+   "fieldtype": "Link",
+   "label": "Taxes Template",
+   "options": "Sales Taxes and Charges Template",
+   "description": "Use a template whose taxes are included in the item rate, because the app shows tax-inclusive prices"
+  },
+  {
+   "fieldname": "delivery",
+   "fieldtype": "Section Break",
+   "label": "Delivery"
+  },
+  {
+   "fieldname": "minimum_order",
+   "fieldtype": "Currency",
+   "label": "Minimum Order",
+   "default": "0"
+  },
+  {
+   "fieldname": "delivery_fee",
+   "fieldtype": "Currency",
+   "label": "Delivery Fee",
+   "default": "0"
+  },
+  {
+   "fieldname": "free_delivery_above",
+   "fieldtype": "Currency",
+   "label": "Free Delivery Above",
+   "default": "0"
+  },
+  {
+   "fieldname": "cb3",
+   "fieldtype": "Column Break",
+   "label": " "
+  },
+  {
+   "fieldname": "delivery_account",
+   "fieldtype": "Link",
+   "label": "Delivery Income Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "deliver_to_all_pincodes",
+   "fieldtype": "Check",
+   "label": "Deliver To All Pincodes",
+   "default": "0"
+  },
+  {
+   "fieldname": "default_delivery_days",
+   "fieldtype": "Int",
+   "label": "Default Delivery Days",
+   "default": "4"
+  },
+  {
+   "fieldname": "max_packs_per_item",
+   "fieldtype": "Int",
+   "label": "Max Packs Per Item",
+   "default": "20"
+  },
+  {
+   "fieldname": "payments",
+   "fieldtype": "Section Break",
+   "label": "Online Payment"
+  },
+  {
+   "fieldname": "payment_gateway",
+   "fieldtype": "Select",
+   "label": "Payment Gateway",
+   "options": "\nRazorpay\nTest",
+   "description": "Test only pretends to take money and works in test mode only"
+  },
+  {
+   "fieldname": "payment_account",
+   "fieldtype": "Link",
+   "label": "Account That Receives Online Payments",
+   "options": "Account"
+  },
+  {
+   "fieldname": "cb4",
+   "fieldtype": "Column Break",
+   "label": " "
+  },
+  {
+   "fieldname": "razorpay_key_id",
+   "fieldtype": "Data",
+   "label": "Razorpay Key Id"
+  },
+  {
+   "fieldname": "razorpay_key_secret",
+   "fieldtype": "Password",
+   "label": "Razorpay Key Secret"
+  },
+  {
+   "fieldname": "razorpay_webhook_secret",
+   "fieldtype": "Password",
+   "label": "Razorpay Webhook Secret"
+  },
+  {
+   "fieldname": "rewards",
+   "fieldtype": "Section Break",
+   "label": "Referrals and Wallet"
+  },
+  {
+   "fieldname": "referral_welcome",
+   "fieldtype": "Currency",
+   "label": "Credit for the New Customer",
+   "default": "0"
+  },
+  {
+   "fieldname": "referral_reward",
+   "fieldtype": "Currency",
+   "label": "Credit for the Customer Who Referred",
+   "default": "0",
+   "description": "Given when the friend's first order is delivered"
+  },
+  {
+   "fieldname": "cb5",
+   "fieldtype": "Column Break",
+   "label": " "
+  },
+  {
+   "fieldname": "wallet_max_percent",
+   "fieldtype": "Percent",
+   "label": "Most of an Order That Credit Can Pay",
+   "default": "50"
+  },
+  {
+   "fieldname": "returns",
+   "fieldtype": "Section Break",
+   "label": "Returns"
+  },
+  {
+   "fieldname": "return_days",
+   "fieldtype": "Int",
+   "label": "Days to Return After Delivery",
+   "default": "15"
+  },
+  {
+   "fieldname": "returns_warehouse",
+   "fieldtype": "Link",
+   "label": "Returns Warehouse",
+   "options": "Warehouse",
+   "description": "Use a separate warehouse, because returned medicines are not resold in the app"
+  },
+  {
+   "fieldname": "services",
+   "fieldtype": "Section Break",
+   "label": "Courier, Push and Video"
+  },
+  {
+   "fieldname": "courier_webhook_token",
+   "fieldtype": "Password",
+   "label": "Courier Webhook Token",
+   "description": "The courier sends this in the x-api-key header"
+  },
+  {
+   "fieldname": "firebase_service_account",
+   "fieldtype": "Password",
+   "label": "Firebase Service Account",
+   "description": "Paste the whole JSON key of the Firebase service account"
+  },
+  {
+   "fieldname": "cb6",
+   "fieldtype": "Column Break",
+   "label": " "
+  },
+  {
+   "fieldname": "video_server",
+   "fieldtype": "Data",
+   "label": "Video Server",
+   "default": "https://meet.jit.si",
+   "description": "A Jitsi Meet server. Each consultation gets its own private room."
+  },
+  {
+   "fieldname": "app_link",
+   "fieldtype": "Data",
+   "label": "App Link",
+   "options": "URL",
+   "description": "Added when customers share a medicine or their referral code"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-30 08:00:00",
+ "modified_by": "Administrator",
+ "module": "Rx Store",
+ "name": "Rx Store Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "issingle": 1
+}

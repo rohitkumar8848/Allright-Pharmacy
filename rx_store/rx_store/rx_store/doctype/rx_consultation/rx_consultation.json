@@ -1,0 +1,171 @@
+{
+ "actions": [],
+ "creation": "2026-12-30 08:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "doctor",
+  "customer",
+  "starts_on",
+  "status",
+  "c1",
+  "patient_name",
+  "age",
+  "gender",
+  "consent_on",
+  "video_url",
+  "symptoms",
+  "p",
+  "diagnosis",
+  "medicines",
+  "advice",
+  "private_notes",
+  "prescription"
+ ],
+ "fields": [
+  {
+   "fieldname": "doctor",
+   "fieldtype": "Link",
+   "label": "Doctor",
+   "options": "Rx Doctor",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer",
+   "reqd": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "starts_on",
+   "fieldtype": "Datetime",
+   "label": "Starts On",
+   "reqd": 1,
+   "in_list_view": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Booked\nCompleted\nCancelled\nNo show",
+   "default": "Booked",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "c1",
+   "fieldtype": "Column Break",
+   "label": " "
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "reqd": 1,
+   "in_list_view": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "age",
+   "fieldtype": "Int",
+   "label": "Age",
+   "reqd": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": "Female\nMale\nOther",
+   "reqd": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "consent_on",
+   "fieldtype": "Datetime",
+   "label": "Patient Agreed to Video Consultation On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "video_url",
+   "fieldtype": "Data",
+   "label": "Video Url",
+   "options": "URL",
+   "read_only": 1
+  },
+  {
+   "fieldname": "symptoms",
+   "fieldtype": "Small Text",
+   "label": "Symptoms",
+   "reqd": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "p",
+   "fieldtype": "Section Break",
+   "label": "Doctor's Notes"
+  },
+  {
+   "fieldname": "diagnosis",
+   "fieldtype": "Small Text",
+   "label": "Provisional Diagnosis"
+  },
+  {
+   "fieldname": "medicines",
+   "fieldtype": "Table",
+   "label": "Medicines",
+   "options": "Rx Consultation Medicine"
+  },
+  {
+   "fieldname": "advice",
+   "fieldtype": "Small Text",
+   "label": "Advice"
+  },
+  {
+   "fieldname": "private_notes",
+   "fieldtype": "Small Text",
+   "label": "Private Notes",
+   "description": "Not shown to the patient"
+  },
+  {
+   "fieldname": "prescription",
+   "fieldtype": "Link",
+   "label": "Prescription",
+   "options": "Rx Prescription",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-30 08:00:00",
+ "modified_by": "Administrator",
+ "module": "Rx Store",
+ "name": "Rx Consultation",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1
+  },
+  {
+   "role": "Rx Doctor",
+   "read": 1,
+   "write": 1,
+   "print": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "autoname": "RXCON-.YYYY.-.#####",
+ "title_field": "patient_name"
+}

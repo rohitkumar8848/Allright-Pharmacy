@@ -1,0 +1,18 @@
+[project]
+name = "rx_store"
+authors = [{ name = "Rx Store" }]
+description = "Online pharmacy backend for ERPNext: mobile API, generic substitutes and prescription review"
+requires-python = ">=3.14"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = []
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.format]
+indent-style = "tab"

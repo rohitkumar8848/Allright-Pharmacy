@@ -1,0 +1,155 @@
+{
+ "actions": [],
+ "creation": "2026-12-30 08:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "code",
+  "description",
+  "enabled",
+  "show_in_app",
+  "d",
+  "discount_type",
+  "discount",
+  "max_discount",
+  "c1",
+  "minimum_order",
+  "first_order_only",
+  "valid_from",
+  "valid_upto",
+  "uses_per_customer",
+  "total_uses"
+ ],
+ "fields": [
+  {
+   "fieldname": "code",
+   "fieldtype": "Data",
+   "label": "Code",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1,
+   "description": "Letters and digits, for example WELCOME100"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Data",
+   "label": "Description",
+   "in_list_view": 1,
+   "description": "Shown to customers"
+  },
+  {
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled",
+   "default": "1",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "show_in_app",
+   "fieldtype": "Check",
+   "label": "List in the App",
+   "default": "0"
+  },
+  {
+   "fieldname": "d",
+   "fieldtype": "Section Break",
+   "label": "Discount"
+  },
+  {
+   "fieldname": "discount_type",
+   "fieldtype": "Select",
+   "label": "Discount Type",
+   "options": "Amount\nPercent",
+   "default": "Amount",
+   "reqd": 1
+  },
+  {
+   "fieldname": "discount",
+   "fieldtype": "Float",
+   "label": "Discount",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "max_discount",
+   "fieldtype": "Currency",
+   "label": "Max Discount",
+   "description": "Upper limit for a percent coupon. 0 means no limit."
+  },
+  {
+   "fieldname": "c1",
+   "fieldtype": "Column Break",
+   "label": " "
+  },
+  {
+   "fieldname": "minimum_order",
+   "fieldtype": "Currency",
+   "label": "Minimum Order"
+  },
+  {
+   "fieldname": "first_order_only",
+   "fieldtype": "Check",
+   "label": "First Order Only"
+  },
+  {
+   "fieldname": "valid_from",
+   "fieldtype": "Date",
+   "label": "Valid From"
+  },
+  {
+   "fieldname": "valid_upto",
+   "fieldtype": "Date",
+   "label": "Valid Upto"
+  },
+  {
+   "fieldname": "uses_per_customer",
+   "fieldtype": "Int",
+   "label": "Uses Per Customer",
+   "default": "1"
+  },
+  {
+   "fieldname": "total_uses",
+   "fieldtype": "Int",
+   "label": "Total Uses",
+   "description": "0 means no limit"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-30 08:00:00",
+ "modified_by": "Administrator",
+ "module": "Rx Store",
+ "name": "Rx Coupon",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Sales Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "autoname": "field:code"
+}

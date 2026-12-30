@@ -1,0 +1,119 @@
+{
+ "actions": [],
+ "creation": "2026-12-29 10:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "composition",
+  "dosage_form",
+  "block_substitution",
+  "info",
+  "uses",
+  "how_to_use",
+  "side_effects",
+  "warnings"
+ ],
+ "fields": [
+  {
+   "fieldname": "composition",
+   "fieldtype": "Data",
+   "label": "Composition",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1,
+   "description": "Exact salts and strengths, e.g. Metformin 500 mg SR + Glimepiride 2 mg"
+  },
+  {
+   "fieldname": "dosage_form",
+   "fieldtype": "Select",
+   "label": "Dosage Form",
+   "options": "Tablet\nCapsule\nSyrup\nInjection\nCream\nDrops\nInhaler\nPowder\nOther",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "block_substitution",
+   "fieldtype": "Check",
+   "label": "Do Not Suggest Substitutes",
+   "in_list_view": 1,
+   "description": "Tick for narrow therapeutic index medicines such as levothyroxine, warfarin or phenytoin"
+  },
+  {
+   "fieldname": "info",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "uses",
+   "fieldtype": "Small Text",
+   "label": "Uses"
+  },
+  {
+   "fieldname": "how_to_use",
+   "fieldtype": "Small Text",
+   "label": "How To Use"
+  },
+  {
+   "fieldname": "side_effects",
+   "fieldtype": "Small Text",
+   "label": "Side Effects"
+  },
+  {
+   "fieldname": "warnings",
+   "fieldtype": "Small Text",
+   "label": "Warnings"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-29 10:00:00",
+ "modified_by": "Administrator",
+ "module": "Rx Store",
+ "name": "Rx Composition",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Item Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Rx Pharmacist",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "autoname": "hash",
+ "title_field": "composition",
+ "show_title_field_in_link": 1,
+ "search_fields": "composition,dosage_form"
+}

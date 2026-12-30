@@ -1,0 +1,903 @@
+{
+ "home": {
+  "store": {
+   "name": "Allright Pharmacy",
+   "support_phone": "",
+   "support_email": "",
+   "licences": "",
+   "pharmacist": "",
+   "free_delivery_above": 499.0,
+   "app_link": "",
+   "consultations": true
+  },
+  "categories": [
+   "Diabetes",
+   "Heart & BP",
+   "Stomach Care",
+   "Pain Relief",
+   "Vitamins",
+   "Skin Care"
+  ],
+  "featured": [
+   {
+    "item_code": "RX-018",
+    "name": "D-Asha 60K",
+    "category": "Vitamins",
+    "image": null,
+    "manufacturer": "Asha Generics",
+    "composition": "Cholecalciferol 60000 IU",
+    "composition_id": "nikl0tbrk5",
+    "form": "Capsule",
+    "pack": "Strip of 4 capsules",
+    "units": 4.0,
+    "price": 52.0,
+    "mrp": 90.0,
+    "unit_price": 13.0,
+    "discount": 42,
+    "rx_required": false,
+    "substitutable": true,
+    "in_stock": true
+   },
+   {
+    "item_code": "RX-020",
+    "name": "Dermasoft Moisturiser",
+    "category": "Skin Care",
+    "image": null,
+    "manufacturer": "Meridian Healthcare",
+    "composition": "",
+    "composition_id": null,
+    "form": "",
+    "pack": "Bottle of 100 ml",
+    "units": 100.0,
+    "price": 212.0,
+    "mrp": 249.0,
+    "unit_price": 2.12,
+    "discount": 15,
+    "rx_required": false,
+    "substitutable": false,
+    "in_stock": true
+   },
+   {
+    "item_code": "RX-015",
+    "name": "Feverex 500",
+    "category": "Pain Relief",
+    "image": null,
+    "manufacturer": "Meridian Healthcare",
+    "composition": "Paracetamol 500 mg",
+    "composition_id": "nik1hb7qj0",
+    "form": "Tablet",
+    "pack": "Strip of 15 tablets",
+    "units": 15.0,
+    "price": 18.0,
+    "mrp": 20.0,
+    "unit_price": 1.2,
+    "discount": 10,
+    "rx_required": false,
+    "substitutable": true,
+    "in_stock": true
+   },
+   {
+    "item_code": "RX-016",
+    "name": "Paracure 500",
+    "category": "Pain Relief",
+    "image": null,
+    "manufacturer": "Asha Generics",
+    "composition": "Paracetamol 500 mg",
+    "composition_id": "nik1hb7qj0",
+    "form": "Tablet",
+    "pack": "Strip of 15 tablets",
+    "units": 15.0,
+    "price": 10.0,
+    "mrp": 15.0,
+    "unit_price": 0.67,
+    "discount": 33,
+    "rx_required": false,
+    "substitutable": true,
+    "in_stock": true
+   },
+   {
+    "item_code": "RX-019",
+    "name": "Relivo Gel",
+    "category": "Pain Relief",
+    "image": null,
+    "manufacturer": "Kaveri Labs",
+    "composition": "Diclofenac 1.16% gel",
+    "composition_id": "nikp9ea31t",
+    "form": "Cream",
+    "pack": "Tube of 30 g",
+    "units": 30.0,
+    "price": 79.0,
+    "mrp": 95.0,
+    "unit_price": 2.63,
+    "discount": 17,
+    "rx_required": false,
+    "substitutable": true,
+    "in_stock": true
+   },
+   {
+    "item_code": "RX-017",
+    "name": "Sunvita D3 60K",
+    "category": "Vitamins",
+    "image": null,
+    "manufacturer": "Northline Pharma",
+    "composition": "Cholecalciferol 60000 IU",
+    "composition_id": "nikl0tbrk5",
+    "form": "Capsule",
+    "pack": "Strip of 4 capsules",
+    "units": 4.0,
+    "price": 129.0,
+    "mrp": 148.0,
+    "unit_price": 32.25,
+    "discount": 13,
+    "rx_required": false,
+    "substitutable": true,
+    "in_stock": true
+   }
+  ],
+  "buy_again": [],
+  "unread": 0
+ },
+ "products": {
+  "RX-001": {
+   "product": {
+    "item_code": "RX-001",
+    "name": "Glucorin SR 500",
+    "category": "Diabetes",
+    "image": null,
+    "manufacturer": "Northline Pharma",
+    "composition": "Metformin 500 mg SR",
+    "composition_id": "nikbaqff4t",
+    "form": "Tablet",
+    "pack": "Strip of 10 tablets",
+    "units": 10.0,
+    "price": 45.0,
+    "mrp": 48.0,
+    "unit_price": 4.5,
+    "discount": 6,
+    "rx_required": true,
+    "substitutable": true,
+    "in_stock": true
+   },
+   "info": {
+    "uses": "Type 2 diabetes",
+    "how_to_use": "Take with food, at the same time each day. Swallow whole.",
+    "side_effects": "Nausea, loose stools, metallic taste",
+    "warnings": "Tell your doctor if you have kidney or liver disease."
+   },
+   "substitutes": [
+    {
+     "item_code": "RX-002",
+     "name": "Metvia SR 500",
+     "category": "Diabetes",
+     "image": null,
+     "manufacturer": "Asha Generics",
+     "composition": "Metformin 500 mg SR",
+     "composition_id": "nikbaqff4t",
+     "form": "Tablet",
+     "pack": "Strip of 15 tablets",
+     "units": 15.0,
+     "price": 24.0,
+     "mrp": 42.0,
+     "unit_price": 1.6,
+     "discount": 43,
+     "rx_required": true,
+     "substitutable": true,
+     "in_stock": true,
+     "saving": 64
+    },
+    {
+     "item_code": "RX-003",
+     "name": "Diaform SR 500",
+     "category": "Diabetes",
+     "image": null,
+     "manufacturer": "Kaveri Labs",
+     "composition": "Metformin 500 mg SR",
+     "composition_id": "nikbaqff4t",
+     "form": "Tablet",
+     "pack": "Strip of 10 tablets",
+     "units": 10.0,
+     "price": 19.0,
+     "mrp": 30.0,
+     "unit_price": 1.9,
+     "discount": 37,
+     "rx_required": true,
+     "substitutable": true,
+     "in_stock": true,
+     "saving": 58
+    }
+   ]
+  },
+  "RX-002": {
+   "product": {
+    "item_code": "RX-002",
+    "name": "Metvia SR 500",
+    "category": "Diabetes",
+    "image": null,
+    "manufacturer": "Asha Generics",
+    "composition": "Metformin 500 mg SR",
+    "composition_id": "nikbaqff4t",
+    "form": "Tablet",
+    "pack": "Strip of 15 tablets",
+    "units": 15.0,
+    "price": 24.0,
+    "mrp": 42.0,
+    "unit_price": 1.6,
+    "discount": 43,
+    "rx_required": true,
+    "substitutable": true,
+    "in_stock": true
+   },
+   "info": {
+    "uses": "Type 2 diabetes",
+    "how_to_use": "Take with food, at the same time each day. Swallow whole.",
+    "side_effects": "Nausea, loose stools, metallic taste",
+    "warnings": "Tell your doctor if you have kidney or liver disease."
+   },
+   "substitutes": []
+  },
+  "RX-003": {
+   "product": {
+    "item_code": "RX-003",
+    "name": "Diaform SR 500",
+    "category": "Diabetes",
+    "image": null,
+    "manufacturer": "Kaveri Labs",
+    "composition": "Metformin 500 mg SR",
+    "composition_id": "nikbaqff4t",
+    "form": "Tablet",
+    "pack": "Strip of 10 tablets",
+    "units": 10.0,
+    "price": 19.0,
+    "mrp": 30.0,
+    "unit_price": 1.9,
+    "discount": 37,
+    "rx_required": true,
+    "substitutable": true,
+    "in_stock": true
+   },
+   "info": {
+    "uses": "Type 2 diabetes",
+    "how_to_use": "Take with food, at the same time each day. Swallow whole.",
+    "side_effects": "Nausea, loose stools, metallic taste",
+    "warnings": "Tell your doctor if you have kidney or liver disease."
+   },
+   "substitutes": [
+    {
+     "item_code": "RX-002",
+     "name": "Metvia SR 500",
+     "category": "Diabetes",
+     "image": null,
+     "manufacturer": "Asha Generics",
+     "composition": "Metformin 500 mg SR",
+     "composition_id": "nikbaqff4t",
+     "form": "Tablet",
+     "pack": "Strip of 15 tablets",
+     "units": 15.0,
+     "price": 24.0,
+     "mrp": 42.0,
+     "unit_price": 1.6,
+     "discount": 43,
+     "rx_required": true,
+     "substitutable": true,
+     "in_stock": true,
+     "saving": 16
+    }
+   ]
+  },
+  "RX-004": {
+   "product": {
+    "item_code": "RX-004",
+    "name": "Glimstar M2",
+    "category": "Diabetes",
+    "image": null,
+    "manufacturer": "Northline Pharma",
+    "composition": "Glimepiride 2 mg + Metformin 500 mg SR",
+    "composition_id": "nikkls0b7r",
+    "form": "Tablet",
+    "pack": "Strip of 15 tablets",
+    "units": 15.0,
+    "price": 168.0,
+    "mrp": 186.0,
+    "unit_price": 11.2,
+    "discount": 10,
+    "rx_required": true,
+    "substitutable": true,
+    "in_stock": true
+   },
+   "info": {
+    "uses": "Type 2 diabetes",
+    "how_to_use": "Take with the first main meal.",
+    "side_effects": "Low blood sugar, nausea, headache",
+    "warnings": "Keep sugar or glucose with you in case of low blood sugar."
+   },
+   "substitutes": [
+    {
+     "item_code": "RX-005",
+     "name": "Glimeva M2",
+     "category": "Diabetes",
+     "image": null,
+     "manufacturer": "Asha Generics",
+     "composition": "Glimepiride 2 mg + Metformin 500 mg SR",
+     "composition_id": "nikkls0b7r",
+     "form": "Tablet",
+     "pack": "Strip of 15 tablets",
+     "units": 15.0,
+     "price": 69.0,
+     "mrp": 130.0,
+     "unit_price": 4.6,
+     "discount": 47,
+     "rx_required": true,
+     "substitutable": true,
+     "in_stock": true,
+     "saving": 59
+    }
+   ]
+  },
+  "RX-005": {
+   "product": {
+    "item_code": "RX-005",
+    "name": "Glimeva M2",
+    "category": "Diabetes",
+    "image": null,
+    "manufacturer": "Asha Generics",
+    "composition": "Glimepiride 2 mg + Metformin 500 mg SR",
+    "composition_id": "nikkls0b7r",
+    "form": "Tablet",
+    "pack": "Strip of 15 tablets",
+    "units": 15.0,
+    "price": 69.0,
+    "mrp": 130.0,
+    "unit_price": 4.6,
+    "discount": 47,
+    "rx_required": true,
+    "substitutable": true,
+    "in_stock": true
+   },
+   "info": {
+    "uses": "Type 2 diabetes",
+    "how_to_use": "Take with the first main meal.",
+    "side_effects": "Low blood sugar, nausea, headache",
+    "warnings": "Keep sugar or glucose with you in case of low blood sugar."
+   },
+   "substitutes": []
+  },
+  "RX-006": {
+   "product": {
+    "item_code": "RX-006",
+    "name": "Telmora 40",
+    "category": "Heart & BP",
+    "image": null,
+    "manufacturer": "Northline Pharma",
+    "composition": "Telmisartan 40 mg",
+    "composition_id": "nik7pbhmm1",
+    "form": "Tablet",
+    "pack": "Strip of 15 tablets",
+    "units": 15.0,
+    "price": 101.0,
+    "mrp": 112.0,
+    "unit_price": 6.73,
+    "discount": 10,
+    "rx_required": true,
+    "substitutable": true,
+    "in_stock": true
+   },
+   "info": {
+    "uses": "High blood pressure",
+    "how_to_use": "Take once a day, with or without food.",
+    "side_effects": "Dizziness, back pain",
+    "warnings": "Do not use in pregnancy."
+   },
+   "substitutes": [
+    {
+     "item_code": "RX-007",
+     "name": "Telsafe 40",
+     "category": "Heart & BP",
+     "image": null,
+     "manufacturer": "Asha Generics",
+     "composition": "Telmisartan 40 mg",
+     "composition_id": "nik7pbhmm1",
+     "form": "Tablet",
+     "pack": "Strip of 15 tablets",
+     "units": 15.0,
+     "price": 41.0,
+     "mrp": 78.0,
+     "unit_price": 2.73,
+     "discount": 47,
+     "rx_required": true,
+     "substitutable": true,
+     "in_stock": true,
+     "saving": 59
+    }
+   ]
+  },
+  "RX-007": {
+   "product": {
+    "item_code": "RX-007",
+    "name": "Telsafe 40",
+    "category": "Heart & BP",
+    "image": null,
+    "manufacturer": "Asha Generics",
+    "composition": "Telmisartan 40 mg",
+    "composition_id": "nik7pbhmm1",
+    "form": "Tablet",
+    "pack": "Strip of 15 tablets",
+    "units": 15.0,
+    "price": 41.0,
+    "mrp": 78.0,
+    "unit_price": 2.73,
+    "discount": 47,
+    "rx_required": true,
+    "substitutable": true,
+    "in_stock": true
+   },
+   "info": {
+    "uses": "High blood pressure",
+    "how_to_use": "Take once a day, with or without food.",
+    "side_effects": "Dizziness, back pain",
+    "warnings": "Do not use in pregnancy."
+   },
+   "substitutes": []
+  },
+  "RX-008": {
+   "product": {
+    "item_code": "RX-008",
+    "name": "Lipidor 10",
+    "category": "Heart & BP",
+    "image": null,
+    "manufacturer": "Meridian Healthcare",
+    "composition": "Atorvastatin 10 mg",
+    "composition_id": "nikbn2icjv",
+    "form": "Tablet",
+    "pack": "Strip of 15 tablets",
+    "units": 15.0,
+    "price": 132.0,
+    "mrp": 146.0,
+    "unit_price": 8.8,
+    "discount": 10,
+    "rx_required": true,
+    "substitutable": true,
+    "in_stock": true
+   },
+   "info": {
+    "uses": "High cholesterol",
+    "how_to_use": "Take once a day at the same time.",
+    "side_effects": "Muscle pain, headache",
+    "warnings": "Report unexplained muscle pain to your doctor."
+   },
+   "substitutes": [
+    {
+     "item_code": "RX-009",
+     "name": "Atorwell 10",
+     "category": "Heart & BP",
+     "image": null,
+     "manufacturer": "Kaveri Labs",
+     "composition": "Atorvastatin 10 mg",
+     "composition_id": "nikbn2icjv",
+     "form": "Tablet",
+     "pack": "Strip of 10 tablets",
+     "units": 10.0,
+     "price": 34.0,
+     "mrp": 60.0,
+     "unit_price": 3.4,
+     "discount": 43,
+     "rx_required": true,
+     "substitutable": true,
+     "in_stock": true,
+     "saving": 61
+    }
+   ]
+  },
+  "RX-009": {
+   "product": {
+    "item_code": "RX-009",
+    "name": "Atorwell 10",
+    "category": "Heart & BP",
+    "image": null,
+    "manufacturer": "Kaveri Labs",
+    "composition": "Atorvastatin 10 mg",
+    "composition_id": "nikbn2icjv",
+    "form": "Tablet",
+    "pack": "Strip of 10 tablets",
+    "units": 10.0,
+    "price": 34.0,
+    "mrp": 60.0,
+    "unit_price": 3.4,
+    "discount": 43,
+    "rx_required": true,
+    "substitutable": true,
+    "in_stock": true
+   },
+   "info": {
+    "uses": "High cholesterol",
+    "how_to_use": "Take once a day at the same time.",
+    "side_effects": "Muscle pain, headache",
+    "warnings": "Report unexplained muscle pain to your doctor."
+   },
+   "substitutes": []
+  },
+  "RX-010": {
+   "product": {
+    "item_code": "RX-010",
+    "name": "Pantaday 40",
+    "category": "Stomach Care",
+    "image": null,
+    "manufacturer": "Meridian Healthcare",
+    "composition": "Pantoprazole 40 mg",
+    "composition_id": "nikfrsndt7",
+    "form": "Tablet",
+    "pack": "Strip of 15 tablets",
+    "units": 15.0,
+    "price": 149.0,
+    "mrp": 165.0,
+    "unit_price": 9.93,
+    "discount": 10,
+    "rx_required": true,
+    "substitutable": true,
+    "in_stock": true
+   },
+   "info": {
+    "uses": "Acidity and reflux",
+    "how_to_use": "Take 30 minutes before breakfast.",
+    "side_effects": "Headache, loose stools",
+    "warnings": "Do not use for long periods without medical advice."
+   },
+   "substitutes": [
+    {
+     "item_code": "RX-011",
+     "name": "Pancalm 40",
+     "category": "Stomach Care",
+     "image": null,
+     "manufacturer": "Asha Generics",
+     "composition": "Pantoprazole 40 mg",
+     "composition_id": "nikfrsndt7",
+     "form": "Tablet",
+     "pack": "Strip of 15 tablets",
+     "units": 15.0,
+     "price": 48.0,
+     "mrp": 95.0,
+     "unit_price": 3.2,
+     "discount": 49,
+     "rx_required": true,
+     "substitutable": true,
+     "in_stock": true,
+     "saving": 68
+    }
+   ]
+  },
+  "RX-011": {
+   "product": {
+    "item_code": "RX-011",
+    "name": "Pancalm 40",
+    "category": "Stomach Care",
+    "image": null,
+    "manufacturer": "Asha Generics",
+    "composition": "Pantoprazole 40 mg",
+    "composition_id": "nikfrsndt7",
+    "form": "Tablet",
+    "pack": "Strip of 15 tablets",
+    "units": 15.0,
+    "price": 48.0,
+    "mrp": 95.0,
+    "unit_price": 3.2,
+    "discount": 49,
+    "rx_required": true,
+    "substitutable": true,
+    "in_stock": true
+   },
+   "info": {
+    "uses": "Acidity and reflux",
+    "how_to_use": "Take 30 minutes before breakfast.",
+    "side_effects": "Headache, loose stools",
+    "warnings": "Do not use for long periods without medical advice."
+   },
+   "substitutes": []
+  },
+  "RX-012": {
+   "product": {
+    "item_code": "RX-012",
+    "name": "Thyrobal 50",
+    "category": "Diabetes",
+    "image": null,
+    "manufacturer": "Northline Pharma",
+    "composition": "Levothyroxine 50 mcg",
+    "composition_id": "nikdff6bnl",
+    "form": "Tablet",
+    "pack": "Bottle of 100 tablets",
+    "units": 100.0,
+    "price": 138.0,
+    "mrp": 150.0,
+    "unit_price": 1.38,
+    "discount": 8,
+    "rx_required": true,
+    "substitutable": false,
+    "in_stock": true
+   },
+   "info": {
+    "uses": "Underactive thyroid",
+    "how_to_use": "Take on an empty stomach, 30 minutes before breakfast.",
+    "side_effects": "Palpitations if the dose is too high",
+    "warnings": "Do not change brand without asking your doctor."
+   },
+   "substitutes": []
+  },
+  "RX-013": {
+   "product": {
+    "item_code": "RX-013",
+    "name": "Azivent 500",
+    "category": "Pain Relief",
+    "image": null,
+    "manufacturer": "Meridian Healthcare",
+    "composition": "Azithromycin 500 mg",
+    "composition_id": "nikf72ojq9",
+    "form": "Tablet",
+    "pack": "Strip of 3 tablets",
+    "units": 3.0,
+    "price": 107.0,
+    "mrp": 119.0,
+    "unit_price": 35.67,
+    "discount": 10,
+    "rx_required": true,
+    "substitutable": true,
+    "in_stock": true
+   },
+   "info": {
+    "uses": "Bacterial infections",
+    "how_to_use": "Finish the full course.",
+    "side_effects": "Loose stools, stomach pain",
+    "warnings": "Does not work against viral infections."
+   },
+   "substitutes": []
+  },
+  "RX-014": {
+   "product": {
+    "item_code": "RX-014",
+    "name": "Cefiron 200",
+    "category": "Pain Relief",
+    "image": null,
+    "manufacturer": "Kaveri Labs",
+    "composition": "Cefixime 200 mg",
+    "composition_id": "nikspakvrc",
+    "form": "Tablet",
+    "pack": "Strip of 10 tablets",
+    "units": 10.0,
+    "price": 72.0,
+    "mrp": 108.0,
+    "unit_price": 7.2,
+    "discount": 33,
+    "rx_required": true,
+    "substitutable": true,
+    "in_stock": true
+   },
+   "info": {
+    "uses": "Bacterial infections",
+    "how_to_use": "Finish the full course.",
+    "side_effects": "Loose stools, rash",
+    "warnings": "Tell your doctor if you are allergic to penicillin."
+   },
+   "substitutes": []
+  },
+  "RX-015": {
+   "product": {
+    "item_code": "RX-015",
+    "name": "Feverex 500",
+    "category": "Pain Relief",
+    "image": null,
+    "manufacturer": "Meridian Healthcare",
+    "composition": "Paracetamol 500 mg",
+    "composition_id": "nik1hb7qj0",
+    "form": "Tablet",
+    "pack": "Strip of 15 tablets",
+    "units": 15.0,
+    "price": 18.0,
+    "mrp": 20.0,
+    "unit_price": 1.2,
+    "discount": 10,
+    "rx_required": false,
+    "substitutable": true,
+    "in_stock": true
+   },
+   "info": {
+    "uses": "Fever and mild pain",
+    "how_to_use": "Leave at least 4 hours between doses.",
+    "side_effects": "Rare at normal doses",
+    "warnings": "Do not take with other medicines that contain paracetamol."
+   },
+   "substitutes": [
+    {
+     "item_code": "RX-016",
+     "name": "Paracure 500",
+     "category": "Pain Relief",
+     "image": null,
+     "manufacturer": "Asha Generics",
+     "composition": "Paracetamol 500 mg",
+     "composition_id": "nik1hb7qj0",
+     "form": "Tablet",
+     "pack": "Strip of 15 tablets",
+     "units": 15.0,
+     "price": 10.0,
+     "mrp": 15.0,
+     "unit_price": 0.67,
+     "discount": 33,
+     "rx_required": false,
+     "substitutable": true,
+     "in_stock": true,
+     "saving": 44
+    }
+   ]
+  },
+  "RX-016": {
+   "product": {
+    "item_code": "RX-016",
+    "name": "Paracure 500",
+    "category": "Pain Relief",
+    "image": null,
+    "manufacturer": "Asha Generics",
+    "composition": "Paracetamol 500 mg",
+    "composition_id": "nik1hb7qj0",
+    "form": "Tablet",
+    "pack": "Strip of 15 tablets",
+    "units": 15.0,
+    "price": 10.0,
+    "mrp": 15.0,
+    "unit_price": 0.67,
+    "discount": 33,
+    "rx_required": false,
+    "substitutable": true,
+    "in_stock": true
+   },
+   "info": {
+    "uses": "Fever and mild pain",
+    "how_to_use": "Leave at least 4 hours between doses.",
+    "side_effects": "Rare at normal doses",
+    "warnings": "Do not take with other medicines that contain paracetamol."
+   },
+   "substitutes": []
+  },
+  "RX-017": {
+   "product": {
+    "item_code": "RX-017",
+    "name": "Sunvita D3 60K",
+    "category": "Vitamins",
+    "image": null,
+    "manufacturer": "Northline Pharma",
+    "composition": "Cholecalciferol 60000 IU",
+    "composition_id": "nikl0tbrk5",
+    "form": "Capsule",
+    "pack": "Strip of 4 capsules",
+    "units": 4.0,
+    "price": 129.0,
+    "mrp": 148.0,
+    "unit_price": 32.25,
+    "discount": 13,
+    "rx_required": false,
+    "substitutable": true,
+    "in_stock": true
+   },
+   "info": {
+    "uses": "Vitamin D deficiency",
+    "how_to_use": "Usually once a week, with food.",
+    "side_effects": "Rare at normal doses",
+    "warnings": "Do not exceed the advised dose."
+   },
+   "substitutes": [
+    {
+     "item_code": "RX-018",
+     "name": "D-Asha 60K",
+     "category": "Vitamins",
+     "image": null,
+     "manufacturer": "Asha Generics",
+     "composition": "Cholecalciferol 60000 IU",
+     "composition_id": "nikl0tbrk5",
+     "form": "Capsule",
+     "pack": "Strip of 4 capsules",
+     "units": 4.0,
+     "price": 52.0,
+     "mrp": 90.0,
+     "unit_price": 13.0,
+     "discount": 42,
+     "rx_required": false,
+     "substitutable": true,
+     "in_stock": true,
+     "saving": 60
+    }
+   ]
+  },
+  "RX-018": {
+   "product": {
+    "item_code": "RX-018",
+    "name": "D-Asha 60K",
+    "category": "Vitamins",
+    "image": null,
+    "manufacturer": "Asha Generics",
+    "composition": "Cholecalciferol 60000 IU",
+    "composition_id": "nikl0tbrk5",
+    "form": "Capsule",
+    "pack": "Strip of 4 capsules",
+    "units": 4.0,
+    "price": 52.0,
+    "mrp": 90.0,
+    "unit_price": 13.0,
+    "discount": 42,
+    "rx_required": false,
+    "substitutable": true,
+    "in_stock": true
+   },
+   "info": {
+    "uses": "Vitamin D deficiency",
+    "how_to_use": "Usually once a week, with food.",
+    "side_effects": "Rare at normal doses",
+    "warnings": "Do not exceed the advised dose."
+   },
+   "substitutes": []
+  },
+  "RX-019": {
+   "product": {
+    "item_code": "RX-019",
+    "name": "Relivo Gel",
+    "category": "Pain Relief",
+    "image": null,
+    "manufacturer": "Kaveri Labs",
+    "composition": "Diclofenac 1.16% gel",
+    "composition_id": "nikp9ea31t",
+    "form": "Cream",
+    "pack": "Tube of 30 g",
+    "units": 30.0,
+    "price": 79.0,
+    "mrp": 95.0,
+    "unit_price": 2.63,
+    "discount": 17,
+    "rx_required": false,
+    "substitutable": true,
+    "in_stock": true
+   },
+   "info": {
+    "uses": "Muscle and joint pain",
+    "how_to_use": "Apply a thin layer to the skin.",
+    "side_effects": "Skin irritation",
+    "warnings": "Do not use on broken skin."
+   },
+   "substitutes": []
+  },
+  "RX-020": {
+   "product": {
+    "item_code": "RX-020",
+    "name": "Dermasoft Moisturiser",
+    "category": "Skin Care",
+    "image": null,
+    "manufacturer": "Meridian Healthcare",
+    "composition": "",
+    "composition_id": null,
+    "form": "",
+    "pack": "Bottle of 100 ml",
+    "units": 100.0,
+    "price": 212.0,
+    "mrp": 249.0,
+    "unit_price": 2.12,
+    "discount": 15,
+    "rx_required": false,
+    "substitutable": false,
+    "in_stock": true
+   },
+   "info": {},
+   "substitutes": []
+  }
+ },
+ "coupons": [
+  {
+   "code": "WELCOME100",
+   "description": "₹100 off your first order above ₹299"
+  },
+  {
+   "code": "SAVE10",
+   "description": "10% off, up to ₹75"
+  }
+ ],
+ "doctor": {
+  "name": "D1",
+  "doctor_name": "Dr Demo (sample)",
+  "registration_no": "DEMO-0000",
+  "qualification": "MBBS, MD (Medicine)",
+  "speciality": "General physician",
+  "languages": "English, Hindi"
+ }
+}
