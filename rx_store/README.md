@@ -90,6 +90,10 @@ flutter build appbundle --dart-define=API_URL=https://erp.example.com \
 
 Use an https address, because Android and iOS block plain http in release builds.
 
+### See it in a phone's browser
+
+`rx_app/web_preview.sh` builds the app with sample data as a web page in `rx_app/build/web_preview`. Camera, Razorpay and phone notifications only work in the installed app.
+
 ### Rebrand
 
 - Name and colours: `lib/config.dart`

@@ -117,8 +117,12 @@ class Cart extends ChangeNotifier {
   }
 
   Future<void> restore() async {
-    final saved = (await SharedPreferences.getInstance()).getString('cart');
-    if (saved != null) items.addAll((jsonDecode(saved) as Json).cast<String, int>());
+    try {
+      final saved = (await SharedPreferences.getInstance()).getString('cart');
+      if (saved != null) items.addAll((jsonDecode(saved) as Json).cast<String, int>());
+    } catch (_) {
+      // Unreadable storage only means starting with an empty cart.
+    }
     if (items.isNotEmpty) unawaited(refresh());
   }
 
@@ -150,9 +154,17 @@ class Cart extends ChangeNotifier {
     await _changed();
   }
 
+  Future<void> _save() async {
+    try {
+      await (await SharedPreferences.getInstance()).setString('cart', jsonEncode(items));
+    } catch (_) {
+      // Kept for this run only.
+    }
+  }
+
   Future<void> _changed() async {
     notifyListeners();
-    unawaited((await SharedPreferences.getInstance()).setString('cart', jsonEncode(items)));
+    unawaited(_save());
     await refresh();
   }
 
